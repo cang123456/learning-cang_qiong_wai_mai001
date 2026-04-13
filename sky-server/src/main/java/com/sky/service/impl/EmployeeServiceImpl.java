@@ -54,4 +54,14 @@ public class EmployeeServiceImpl implements EmployeeService {
         return employee;
     }
 
+    /**
+     * 新增员工
+     * @param employeeLoginDTO
+     * @return
+     */
+    public void save(EmployeeLoginDTO employeeLoginDTO) {
+
+    }
+
+
 }
